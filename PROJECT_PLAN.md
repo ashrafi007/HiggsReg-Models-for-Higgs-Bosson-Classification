@@ -1,0 +1,77 @@
+# HiggsReg: Model Training Plan (two-device setup)
+
+Context file so both MacBooks (Device A and Device B) work from the same plan.
+
+## 1. Goal
+Train **6 models** (3 per device), once **without tuning** and once **with hyperparameter tuning**, then combine them with **stacking** and **blending**. The base models used in blending must be **heterogeneous** (4 different model families).
+
+Task: multi-output regression. Predict 7 targets from the raw features:
+`m_jj, m_jjj, m_lv, m_jlv, m_bb, m_wbb, m_wwbb`
+
+## 2. Folder layout
+```
+MachineLearningModelTraining/
+├── WithoutTuning/          # 2 notebooks: device A, device B (default settings)
+└── HyperparameterTunned/   # 2 notebooks: device A, device B (Optuna-tuned)
+Models_WithoutTuning/       # saved models + predictions (gitignored)
+Models_HyperparameterTunned/# saved models + predictions (gitignored)
+encoded_data/               # the 3 one-hot CSVs (gitignored, copied by AirDrop)
+draft/                      # old practice work (gitignored, local only)
+Data Preprocessing/         # preprocessing notebooks, EDA, diagrams
+```
+Stacking and blending are two separate notebooks. Each can run on tuned or untuned results.
+
+## 3. Model split
+
+| Device | Models | Family |
+|---|---|---|
+| **A** | MLP | Neural network |
+| **A** | RandomForest | Bagged trees |
+| **A** | Ridge | Linear |
+| **B** | XGBoost | Boosted trees |
+| **B** | CatBoost | Boosted trees (spare) |
+| **B** | Nystroem RBF features + Ridge | Kernel |
+
+## 4. Ensembles
+- **Blending:** meta model = the best single model (expected: MLP). Base models = 4 from different families: XGBoost, RandomForest, Ridge, kernel model. CatBoost is the spare. The meta model trains on **validation-set predictions** of the base models, with `passthrough=False` (it sees only the base predictions, not the raw features). Score on the test set.
+- **Stacking:** all 6 models as base models, Ridge (non-negative weights) as the meta learner, trained on **out-of-fold** predictions from K-fold on a training subsample.
+- If the top-ranked model is not the MLP, re-pick: best = meta, next 4 from distinct families = base.
+
+## 5. Rules that keep both devices compatible
+- Same data files, same split, same `SEED = 0`, same `TARGETS` order.
+- Same `N_TRAIN`, `N_EVAL`, `N_TUNE_TRAIN`, `N_TUNE_VAL` on both devices.
+- Same metrics code (MAE, MSE, RMSE, MedAE, MaxErr, R2, ExplVar, Pearson), macro-averaged over the 7 targets.
+- Never tune on the test set. Tune on a training subsample, score on validation.
+- Save for each model: `{name}.joblib`, `{name}_val.npy`, `{name}_test.npy` (float32, rows in original CSV order), `{name}_best_params.json` (tuned runs), and fit time.
+- Use one shared fold-index file for stacking, so out-of-fold predictions line up across devices.
+- Don't edit shared code on one device without telling the other.
+- Do not commit data, models, `.npy`, `.venv`, or `draft/`.
+
+## 6. Setup on a device
+1. `git clone https://github.com/ashrafi007/HiggsReg-Models-for-Higgs-Bosson-Classification.git` (or `git pull`).
+2. Put these files in `encoded_data/` at the repo root:
+   - `higgs_train_encoded_onehot.csv`
+   - `higgs_val_encoded_onehot.csv`
+   - `higgs_test_encoded_onehot.csv`
+3. Verify the copy matches the other device:
+   ```
+   shasum -a 256 encoded_data/higgs_*_encoded_onehot.csv
+   wc -l encoded_data/higgs_*_encoded_onehot.csv
+   ```
+4. Create your own `.venv` and install the same library versions on both devices (scikit-learn, pandas, numpy, scipy, matplotlib, xgboost, catboost, optuna, joblib). Never copy a venv between machines.
+
+## 7. Hand-off between devices
+After training, copy these to one device (AirDrop, USB drive or shared drive). Not through git:
+- `*_val.npy`, `*_test.npy` for every model
+- `*_oof.npy` for stacking
+- `*_best_params.json` (small, can go through git)
+
+Check that row counts match before running blending or stacking.
+
+## 8. Timing reference (earlier practice run, untuned, full data)
+MLP ~610 s, XGBoost ~716 s, CatBoost ~1750 s, RandomForest ~2380 s, Ridge ~10 s, LightGBM ~20,800 s (too slow, so it is not used).
+For quick tests, lower `N_TRAIN`, `N_EVAL` and the tuning trial counts first.
+
+## 9. Open questions
+- Is "boosting" a separate third ensemble method, or did it mean blending?
+- Final choice for the sixth model (Nystroem kernel model is the current recommendation).
