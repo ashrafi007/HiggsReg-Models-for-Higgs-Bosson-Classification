@@ -1,0 +1,7 @@
+{
+  "n_layers": 2,
+  "units": 256,
+  "alpha": 2.780813439114429e-05,
+  "learning_rate_init": 0.005592778940095614,
+  "batch_size": 1024
+}
