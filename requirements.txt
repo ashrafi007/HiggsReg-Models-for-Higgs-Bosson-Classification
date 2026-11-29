@@ -1,0 +1,11 @@
+# Pinned library versions (Python 3.9)
+numpy==2.0.2
+pandas==2.3.3
+scipy==1.13.1
+scikit-learn==1.6.1
+matplotlib==3.9.4
+xgboost==2.1.4
+catboost==1.2.10
+optuna==5.0.0
+joblib==1.5.3
+ipykernel==6.31.0
