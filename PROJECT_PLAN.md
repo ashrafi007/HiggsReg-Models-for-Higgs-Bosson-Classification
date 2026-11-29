@@ -47,6 +47,20 @@ Stacking and blending are two separate notebooks. Each can run on tuned or untun
 - Don't edit shared code on one device without telling the other.
 - Do not commit data, models, `.npy`, `.venv`, or `draft/`.
 
+## 5a. Shared settings and naming (both devices MUST match)
+```python
+SEED = 0
+TARGETS = ["m_jj", "m_jjj", "m_lv", "m_jlv", "m_bb", "m_wbb", "m_wwbb"]
+N_TRAIN      = 1_000_000   # first N rows of the train CSV
+N_EVAL       = 500_000     # first N rows of the val CSV and of the test CSV
+N_TUNE_TRAIN = 300_000     # tuned notebooks: tuning subsample of the loaded training rows
+N_TUNE_VAL   = 100_000     # tuned notebooks: validation rows that score each trial
+```
+- Rows are the **first N rows** of each CSV (`pd.read_csv(..., nrows=N, dtype="float32")`), never a random sample. This keeps row order identical, so predictions from both devices line up.
+- Notebook names: `DeviceA_WithoutTuning.ipynb`, `DeviceB_WithoutTuning.ipynb`, `DeviceA_Tuned.ipynb`, `DeviceB_Tuned.ipynb`.
+- Model names: `Ridge`, `RandomForest`, `MLP` (Device A); `XGBoost`, `CatBoost`, `NystroemRidge` (Device B).
+- Output layout inside `Models_WithoutTuning/` and `Models_HyperparameterTunned/`: `models/{name}.joblib`, `predictions/{name}_val.npy`, `predictions/{name}_test.npy` (float32), `best_params/{name}_best_params.json` (tuned only), and `summary_deviceA.csv` or `summary_deviceB.csv` with columns `val_<metric>`, `test_<metric>`, `fit_time_s`.
+
 ## 6. Setup on a device
 1. `git clone https://github.com/ashrafi007/HiggsReg-Models-for-Higgs-Bosson-Classification.git` (or `git pull`).
 2. Put these files in `encoded_data/` at the repo root:
