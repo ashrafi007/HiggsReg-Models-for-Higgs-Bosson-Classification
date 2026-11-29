@@ -86,6 +86,42 @@ Check that row counts match before running blending or stacking.
 MLP ~610 s, XGBoost ~716 s, CatBoost ~1750 s, RandomForest ~2380 s, Ridge ~10 s, LightGBM ~20,800 s (too slow, so it is not used).
 For quick tests, lower `N_TRAIN`, `N_EVAL` and the tuning trial counts first.
 
-## 9. Open questions
-- Is "boosting" a separate third ensemble method, or did it mean blending?
-- Final choice for the sixth model (Nystroem kernel model is the current recommendation).
+## 9. Status and decisions (update this section after each step, then push)
+
+Last updated: 2026-11-29 by Device A.
+
+**Decisions made**
+- Both devices load the **first N rows** of each CSV (see 5a). No random sampling.
+- 6 models: Device A = Ridge, RandomForest, MLP; Device B = XGBoost, CatBoost, NystroemRidge.
+- Blending: meta model = best single model (expected MLP). Base models = 4 different families: XGBoost (boosting), RandomForest (bagging), Ridge (linear), NystroemRidge (kernel). CatBoost is the spare. The meta model sees only the base predictions (`passthrough=False`) and trains on validation-set predictions. Test set is used only for the final score.
+- Stacking: all 6 models, Ridge (non-negative) meta learner on out-of-fold predictions.
+- Tuning: Optuna on a 300k-row subsample, scored on a 100k-row validation subset, then retrain the best settings on the full 1M training rows. Never tune on the test set.
+- Old practice work lives in `draft/` (local only, not pushed).
+
+**Progress**
+
+| Step | Device A | Device B |
+|---|---|---|
+| Untuned run | Done (see results below) | _Device B: fill in_ |
+| Tuned run | Not started | _Device B: fill in_ |
+
+**Device A untuned results** (1M train rows, 500k val and test rows, macro average over the 7 targets)
+
+| Model | Val R2 | Test R2 | Test RMSE | Test MAE | Fit time |
+|---|---|---|---|---|---|
+| MLP | 0.6340 | 0.6337 | 0.5575 | 0.3654 | 63 s |
+| RandomForest | 0.3756 | 0.3764 | 0.7827 | 0.5340 | 214 s |
+| Ridge | 0.2550 | 0.2562 | 0.8594 | 0.5976 | 0.8 s |
+
+An earlier run on the full 7.5M training rows scored MLP 0.6562, RandomForest 0.4075, Ridge 0.2565 (test R2). It is kept only as a reference, not for comparison, because the tuned run uses 1M rows.
+
+**Still to do**
+1. Device A: run `DeviceA_Tuned.ipynb` (FAST test first, then the full run).
+2. Device B: finish its untuned and tuned runs and fill in the table above.
+3. Copy each device's `predictions/*.npy` to the other (AirDrop or drive). Every file must be 500,000 x 7.
+4. Write the blending notebook and the stacking notebook (outside the two training folders).
+5. Final comparison tables and charts: untuned vs tuned, plus the ensembles.
+
+## 10. Open questions
+- Is "boosting" a separate third ensemble method, or did it mean blending? Ask the supervisor.
+- How strict is "heterogeneous"? The base set uses 4 different families, with CatBoost as a second boosting model outside the blend.
