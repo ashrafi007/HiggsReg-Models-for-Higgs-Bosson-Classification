@@ -12,3 +12,6 @@ Models_HyperparameterTunned/*
 !Models_WithoutTuning/.gitkeep
 !Models_HyperparameterTunned/.gitkeep
 catboost_info/
+Models_Ensembles/*
+!Models_Ensembles/.gitkeep
+Models_Ensembles_FAST/
