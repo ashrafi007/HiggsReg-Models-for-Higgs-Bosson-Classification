@@ -1,0 +1,27 @@
+# Best models chosen from Ensembles/Comparison.ipynb (test set, 500k rows, macro R2, SEED=0).
+# Regenerate this file if the comparison changes.
+seed: 0
+n_train: 1000000
+n_eval: 500000
+
+best_tree:
+  name: XGBoost
+  variant: tuned
+  test_r2: 0.5974
+  model: Models_HyperparameterTunned/models/XGBoost.joblib
+  params: Models_HyperparameterTunned/best_params/XGBoost_best_params.json
+
+best_neural_network:
+  name: MLP
+  variant: untuned          # untuned 0.6337 vs tuned 0.6291
+  test_r2: 0.6337
+  model: Models_WithoutTuning/models/MLP.joblib   # on Device A only; the tuned MLP is in Models_HyperparameterTunned/models
+
+best_ensemble:
+  name: Stacking
+  variant: tuned
+  test_r2: 0.6324
+  predictions: Models_Ensembles/tuned/stacking/predictions/Stacking_test.npy
+
+# Blending (meta = MLP): untuned 0.5753, tuned 0.6140. Neither beats the best single model.
+best_overall: {name: MLP, variant: untuned, test_r2: 0.6337}

@@ -15,3 +15,10 @@ catboost_info/
 Models_Ensembles/*
 !Models_Ensembles/.gitkeep
 Models_Ensembles_FAST/
+Models_LanguageModels/
+Models_LanguageModels_FAST/
+
+# trained model files (never commit)
+models/
+Models_MultiSeed/
+Models_MultiSeed_FAST/
