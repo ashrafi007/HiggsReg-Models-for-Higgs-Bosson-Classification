@@ -24,3 +24,11 @@ Models_MultiSeed/
 Models_MultiSeed_FAST/
 Features_SetupC/
 Features_SetupC_FAST/
+Models_Classification/
+Models_Classification_FAST/
+Models_Classification_Tuned/
+Models_Classification_Tuned_FAST/
+Models_PaperPipelines/
+Models_PaperPipelines_FAST/
+Models_Classification_Ensembles/
+Models_Classification_Ensembles_FAST/
