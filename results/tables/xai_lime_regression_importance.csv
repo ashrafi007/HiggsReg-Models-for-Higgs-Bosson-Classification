@@ -1,0 +1,407 @@
+model,target,feature,group,mean_abs_weight
+MLP (tuned),m_jj,lepton_pT,lepton,0.009500009151193717
+MLP (tuned),m_jj,lepton_eta,lepton,0.010336539275758824
+MLP (tuned),m_jj,lepton_phi,lepton,0.012375090044994853
+MLP (tuned),m_jj,missing_energy_magnitude,missing energy,0.010686718928715486
+MLP (tuned),m_jj,missing_energy_phi,missing energy,0.012399552425433651
+MLP (tuned),m_jj,jet1_pt,jet1 kinematics,0.09582425006001216
+MLP (tuned),m_jj,jet1_eta,jet1 kinematics,0.013911086977729869
+MLP (tuned),m_jj,jet1_phi,jet1 kinematics,0.015475874512018643
+MLP (tuned),m_jj,jet2_pt,jet2 kinematics,0.082461807274703
+MLP (tuned),m_jj,jet2_eta,jet2 kinematics,0.028174835088409754
+MLP (tuned),m_jj,jet2_phi,jet2 kinematics,0.01896479773390388
+MLP (tuned),m_jj,jet3_pt,jet3 kinematics,0.09235772459374544
+MLP (tuned),m_jj,jet3_eta,jet3 kinematics,0.013686100102327192
+MLP (tuned),m_jj,jet3_phi,jet3 kinematics,0.0493933766283034
+MLP (tuned),m_jj,jet4_pt,jet4 kinematics,0.06161677972042346
+MLP (tuned),m_jj,jet4_eta,jet4 kinematics,0.012565704814685394
+MLP (tuned),m_jj,jet4_phi,jet4 kinematics,0.03169507054665805
+MLP (tuned),m_jj,jet1_btag_0,jet1 b-tag,0.01597975684024872
+MLP (tuned),m_jj,jet1_btag_1,jet1 b-tag,0.020703735865140637
+MLP (tuned),m_jj,jet1_btag_2,jet1 b-tag,0.035389190880747275
+MLP (tuned),m_jj,jet2_btag_0,jet2 b-tag,0.037485086362229046
+MLP (tuned),m_jj,jet2_btag_1,jet2 b-tag,0.011755490777483446
+MLP (tuned),m_jj,jet2_btag_2,jet2 b-tag,0.024848181840493328
+MLP (tuned),m_jj,jet3_btag_0,jet3 b-tag,0.05041393326599125
+MLP (tuned),m_jj,jet3_btag_1,jet3 b-tag,0.019748133554327127
+MLP (tuned),m_jj,jet3_btag_2,jet3 b-tag,0.03304701501109604
+MLP (tuned),m_jj,jet4_btag_0,jet4 b-tag,0.06823522132637279
+MLP (tuned),m_jj,jet4_btag_1,jet4 b-tag,0.02112017931789687
+MLP (tuned),m_jj,jet4_btag_2,jet4 b-tag,0.05622516820176549
+MLP (tuned),m_jjj,lepton_pT,lepton,0.009939194478239672
+MLP (tuned),m_jjj,lepton_eta,lepton,0.0109159907693447
+MLP (tuned),m_jjj,lepton_phi,lepton,0.013125941986248328
+MLP (tuned),m_jjj,missing_energy_magnitude,missing energy,0.0123658742395975
+MLP (tuned),m_jjj,missing_energy_phi,missing energy,0.00986687143909196
+MLP (tuned),m_jjj,jet1_pt,jet1 kinematics,0.1126798433034574
+MLP (tuned),m_jjj,jet1_eta,jet1 kinematics,0.01190808617189508
+MLP (tuned),m_jjj,jet1_phi,jet1 kinematics,0.01105466341239498
+MLP (tuned),m_jjj,jet2_pt,jet2 kinematics,0.1348540694537145
+MLP (tuned),m_jjj,jet2_eta,jet2 kinematics,0.015820227984628173
+MLP (tuned),m_jjj,jet2_phi,jet2 kinematics,0.011340389936857723
+MLP (tuned),m_jjj,jet3_pt,jet3 kinematics,0.1427286946795098
+MLP (tuned),m_jjj,jet3_eta,jet3 kinematics,0.015117383545496063
+MLP (tuned),m_jjj,jet3_phi,jet3 kinematics,0.013394407824308093
+MLP (tuned),m_jjj,jet4_pt,jet4 kinematics,0.05805425427430415
+MLP (tuned),m_jjj,jet4_eta,jet4 kinematics,0.022621633675137885
+MLP (tuned),m_jjj,jet4_phi,jet4 kinematics,0.009070198455361625
+MLP (tuned),m_jjj,jet1_btag_0,jet1 b-tag,0.08310429088344871
+MLP (tuned),m_jjj,jet1_btag_1,jet1 b-tag,0.031772659365232034
+MLP (tuned),m_jjj,jet1_btag_2,jet1 b-tag,0.06552337873236898
+MLP (tuned),m_jjj,jet2_btag_0,jet2 b-tag,0.11038032887230427
+MLP (tuned),m_jjj,jet2_btag_1,jet2 b-tag,0.0481026920112537
+MLP (tuned),m_jjj,jet2_btag_2,jet2 b-tag,0.07614404369485882
+MLP (tuned),m_jjj,jet3_btag_0,jet3 b-tag,0.14641475097718837
+MLP (tuned),m_jjj,jet3_btag_1,jet3 b-tag,0.04983108407890022
+MLP (tuned),m_jjj,jet3_btag_2,jet3 b-tag,0.10032596159853942
+MLP (tuned),m_jjj,jet4_btag_0,jet4 b-tag,0.09933477112972261
+MLP (tuned),m_jjj,jet4_btag_1,jet4 b-tag,0.039229187210067316
+MLP (tuned),m_jjj,jet4_btag_2,jet4 b-tag,0.10588444891005722
+MLP (tuned),m_lv,lepton_pT,lepton,0.7067946010485134
+MLP (tuned),m_lv,lepton_eta,lepton,0.030964917652442657
+MLP (tuned),m_lv,lepton_phi,lepton,0.03181682526075211
+MLP (tuned),m_lv,missing_energy_magnitude,missing energy,0.9775284280119627
+MLP (tuned),m_lv,missing_energy_phi,missing energy,0.03430848688558339
+MLP (tuned),m_lv,jet1_pt,jet1 kinematics,0.030612434181585026
+MLP (tuned),m_lv,jet1_eta,jet1 kinematics,0.03091560452608786
+MLP (tuned),m_lv,jet1_phi,jet1 kinematics,0.03137975720181336
+MLP (tuned),m_lv,jet2_pt,jet2 kinematics,0.03021455781810543
+MLP (tuned),m_lv,jet2_eta,jet2 kinematics,0.03317268795985778
+MLP (tuned),m_lv,jet2_phi,jet2 kinematics,0.026738684085512446
+MLP (tuned),m_lv,jet3_pt,jet3 kinematics,0.02875765926598336
+MLP (tuned),m_lv,jet3_eta,jet3 kinematics,0.027415124839396565
+MLP (tuned),m_lv,jet3_phi,jet3 kinematics,0.0318812779756226
+MLP (tuned),m_lv,jet4_pt,jet4 kinematics,0.029227210567940066
+MLP (tuned),m_lv,jet4_eta,jet4 kinematics,0.02845918622875751
+MLP (tuned),m_lv,jet4_phi,jet4 kinematics,0.03193434318959081
+MLP (tuned),m_lv,jet1_btag_0,jet1 b-tag,0.028730854496187973
+MLP (tuned),m_lv,jet1_btag_1,jet1 b-tag,0.030134770488634353
+MLP (tuned),m_lv,jet1_btag_2,jet1 b-tag,0.030255911524282923
+MLP (tuned),m_lv,jet2_btag_0,jet2 b-tag,0.0551598852415065
+MLP (tuned),m_lv,jet2_btag_1,jet2 b-tag,0.03334559411540988
+MLP (tuned),m_lv,jet2_btag_2,jet2 b-tag,0.04341586698165152
+MLP (tuned),m_lv,jet3_btag_0,jet3 b-tag,0.03963823979292913
+MLP (tuned),m_lv,jet3_btag_1,jet3 b-tag,0.034577602189870216
+MLP (tuned),m_lv,jet3_btag_2,jet3 b-tag,0.04987509807121875
+MLP (tuned),m_lv,jet4_btag_0,jet4 b-tag,0.041965214801400065
+MLP (tuned),m_lv,jet4_btag_1,jet4 b-tag,0.03341887469815549
+MLP (tuned),m_lv,jet4_btag_2,jet4 b-tag,0.05552039139248711
+MLP (tuned),m_jlv,lepton_pT,lepton,0.19248026586840286
+MLP (tuned),m_jlv,lepton_eta,lepton,0.026681996454707875
+MLP (tuned),m_jlv,lepton_phi,lepton,0.01766339605137223
+MLP (tuned),m_jlv,missing_energy_magnitude,missing energy,0.37548923321493777
+MLP (tuned),m_jlv,missing_energy_phi,missing energy,0.01753884104311395
+MLP (tuned),m_jlv,jet1_pt,jet1 kinematics,0.18480370381532168
+MLP (tuned),m_jlv,jet1_eta,jet1 kinematics,0.026414073897754145
+MLP (tuned),m_jlv,jet1_phi,jet1 kinematics,0.027317886758579952
+MLP (tuned),m_jlv,jet2_pt,jet2 kinematics,0.14768055651162718
+MLP (tuned),m_jlv,jet2_eta,jet2 kinematics,0.0225787610702942
+MLP (tuned),m_jlv,jet2_phi,jet2 kinematics,0.02539559024360288
+MLP (tuned),m_jlv,jet3_pt,jet3 kinematics,0.1025824935928096
+MLP (tuned),m_jlv,jet3_eta,jet3 kinematics,0.021082472041185865
+MLP (tuned),m_jlv,jet3_phi,jet3 kinematics,0.018592641987015962
+MLP (tuned),m_jlv,jet4_pt,jet4 kinematics,0.08666777038424592
+MLP (tuned),m_jlv,jet4_eta,jet4 kinematics,0.01758534052980491
+MLP (tuned),m_jlv,jet4_phi,jet4 kinematics,0.015356593272315857
+MLP (tuned),m_jlv,jet1_btag_0,jet1 b-tag,0.23279089486004764
+MLP (tuned),m_jlv,jet1_btag_1,jet1 b-tag,0.11133255244898008
+MLP (tuned),m_jlv,jet1_btag_2,jet1 b-tag,0.1791203178657024
+MLP (tuned),m_jlv,jet2_btag_0,jet2 b-tag,0.13526028311139385
+MLP (tuned),m_jlv,jet2_btag_1,jet2 b-tag,0.07891725401859734
+MLP (tuned),m_jlv,jet2_btag_2,jet2 b-tag,0.12416017580514752
+MLP (tuned),m_jlv,jet3_btag_0,jet3 b-tag,0.08687545081806806
+MLP (tuned),m_jlv,jet3_btag_1,jet3 b-tag,0.04889728741318725
+MLP (tuned),m_jlv,jet3_btag_2,jet3 b-tag,0.05790799629519064
+MLP (tuned),m_jlv,jet4_btag_0,jet4 b-tag,0.061723868816390075
+MLP (tuned),m_jlv,jet4_btag_1,jet4 b-tag,0.020689206264504788
+MLP (tuned),m_jlv,jet4_btag_2,jet4 b-tag,0.03334991878970439
+MLP (tuned),m_bb,lepton_pT,lepton,0.019222202936127544
+MLP (tuned),m_bb,lepton_eta,lepton,0.018471330708292447
+MLP (tuned),m_bb,lepton_phi,lepton,0.01995698894192766
+MLP (tuned),m_bb,missing_energy_magnitude,missing energy,0.022604875439706948
+MLP (tuned),m_bb,missing_energy_phi,missing energy,0.01914324525060191
+MLP (tuned),m_bb,jet1_pt,jet1 kinematics,0.26354194091344263
+MLP (tuned),m_bb,jet1_eta,jet1 kinematics,0.028297213273868388
+MLP (tuned),m_bb,jet1_phi,jet1 kinematics,0.078483491902563
+MLP (tuned),m_bb,jet2_pt,jet2 kinematics,0.24325702414664513
+MLP (tuned),m_bb,jet2_eta,jet2 kinematics,0.03486393403776292
+MLP (tuned),m_bb,jet2_phi,jet2 kinematics,0.0637318700529433
+MLP (tuned),m_bb,jet3_pt,jet3 kinematics,0.22953366319792892
+MLP (tuned),m_bb,jet3_eta,jet3 kinematics,0.031664231277204705
+MLP (tuned),m_bb,jet3_phi,jet3 kinematics,0.019067410801545538
+MLP (tuned),m_bb,jet4_pt,jet4 kinematics,0.11736048607132706
+MLP (tuned),m_bb,jet4_eta,jet4 kinematics,0.034840453349446854
+MLP (tuned),m_bb,jet4_phi,jet4 kinematics,0.020637402300240235
+MLP (tuned),m_bb,jet1_btag_0,jet1 b-tag,0.3408502642958058
+MLP (tuned),m_bb,jet1_btag_1,jet1 b-tag,0.1992001715327648
+MLP (tuned),m_bb,jet1_btag_2,jet1 b-tag,0.31347394294303826
+MLP (tuned),m_bb,jet2_btag_0,jet2 b-tag,0.2886188985148794
+MLP (tuned),m_bb,jet2_btag_1,jet2 b-tag,0.12152550748468716
+MLP (tuned),m_bb,jet2_btag_2,jet2 b-tag,0.2190413349899302
+MLP (tuned),m_bb,jet3_btag_0,jet3 b-tag,0.16472991026341494
+MLP (tuned),m_bb,jet3_btag_1,jet3 b-tag,0.10279575015413535
+MLP (tuned),m_bb,jet3_btag_2,jet3 b-tag,0.14871342948630037
+MLP (tuned),m_bb,jet4_btag_0,jet4 b-tag,0.09221311860516962
+MLP (tuned),m_bb,jet4_btag_1,jet4 b-tag,0.044579642304289846
+MLP (tuned),m_bb,jet4_btag_2,jet4 b-tag,0.10251732667048731
+MLP (tuned),m_wbb,lepton_pT,lepton,0.08183284107112776
+MLP (tuned),m_wbb,lepton_eta,lepton,0.020215317536562968
+MLP (tuned),m_wbb,lepton_phi,lepton,0.016440653900581373
+MLP (tuned),m_wbb,missing_energy_magnitude,missing energy,0.18320307074113437
+MLP (tuned),m_wbb,missing_energy_phi,missing energy,0.015067389444032887
+MLP (tuned),m_wbb,jet1_pt,jet1 kinematics,0.30458809363934036
+MLP (tuned),m_wbb,jet1_eta,jet1 kinematics,0.027160329447138233
+MLP (tuned),m_wbb,jet1_phi,jet1 kinematics,0.01456998803309699
+MLP (tuned),m_wbb,jet2_pt,jet2 kinematics,0.27810167275312236
+MLP (tuned),m_wbb,jet2_eta,jet2 kinematics,0.027098374392161402
+MLP (tuned),m_wbb,jet2_phi,jet2 kinematics,0.01479561449777775
+MLP (tuned),m_wbb,jet3_pt,jet3 kinematics,0.19782707523765006
+MLP (tuned),m_wbb,jet3_eta,jet3 kinematics,0.024569152633990954
+MLP (tuned),m_wbb,jet3_phi,jet3 kinematics,0.016682585424202645
+MLP (tuned),m_wbb,jet4_pt,jet4 kinematics,0.10964215379932758
+MLP (tuned),m_wbb,jet4_eta,jet4 kinematics,0.01978739484559564
+MLP (tuned),m_wbb,jet4_phi,jet4 kinematics,0.014431969307000296
+MLP (tuned),m_wbb,jet1_btag_0,jet1 b-tag,0.29596809523638884
+MLP (tuned),m_wbb,jet1_btag_1,jet1 b-tag,0.15280602867086876
+MLP (tuned),m_wbb,jet1_btag_2,jet1 b-tag,0.25491874527480574
+MLP (tuned),m_wbb,jet2_btag_0,jet2 b-tag,0.24593648745717658
+MLP (tuned),m_wbb,jet2_btag_1,jet2 b-tag,0.11705214715979963
+MLP (tuned),m_wbb,jet2_btag_2,jet2 b-tag,0.19716451292853118
+MLP (tuned),m_wbb,jet3_btag_0,jet3 b-tag,0.18194695399659402
+MLP (tuned),m_wbb,jet3_btag_1,jet3 b-tag,0.0893574688455092
+MLP (tuned),m_wbb,jet3_btag_2,jet3 b-tag,0.13776684728073746
+MLP (tuned),m_wbb,jet4_btag_0,jet4 b-tag,0.11919026299789832
+MLP (tuned),m_wbb,jet4_btag_1,jet4 b-tag,0.049572411109661374
+MLP (tuned),m_wbb,jet4_btag_2,jet4 b-tag,0.11948521093621103
+MLP (tuned),m_wwbb,lepton_pT,lepton,0.14377827567864002
+MLP (tuned),m_wwbb,lepton_eta,lepton,0.025252299845156378
+MLP (tuned),m_wwbb,lepton_phi,lepton,0.015533711008423774
+MLP (tuned),m_wwbb,missing_energy_magnitude,missing energy,0.29819843593325746
+MLP (tuned),m_wwbb,missing_energy_phi,missing energy,0.014729456519004081
+MLP (tuned),m_wwbb,jet1_pt,jet1 kinematics,0.26483670189445035
+MLP (tuned),m_wwbb,jet1_eta,jet1 kinematics,0.02469023114530752
+MLP (tuned),m_wwbb,jet1_phi,jet1 kinematics,0.014259592176598935
+MLP (tuned),m_wwbb,jet2_pt,jet2 kinematics,0.24878224431994597
+MLP (tuned),m_wwbb,jet2_eta,jet2 kinematics,0.024599605859035485
+MLP (tuned),m_wwbb,jet2_phi,jet2 kinematics,0.014309897831802445
+MLP (tuned),m_wwbb,jet3_pt,jet3 kinematics,0.17723793075778801
+MLP (tuned),m_wwbb,jet3_eta,jet3 kinematics,0.02414601203481703
+MLP (tuned),m_wwbb,jet3_phi,jet3 kinematics,0.015634096517635483
+MLP (tuned),m_wwbb,jet4_pt,jet4 kinematics,0.10659549791096429
+MLP (tuned),m_wwbb,jet4_eta,jet4 kinematics,0.017718088717231746
+MLP (tuned),m_wwbb,jet4_phi,jet4 kinematics,0.013730472615328608
+MLP (tuned),m_wwbb,jet1_btag_0,jet1 b-tag,0.190948164346727
+MLP (tuned),m_wwbb,jet1_btag_1,jet1 b-tag,0.09334842979236861
+MLP (tuned),m_wwbb,jet1_btag_2,jet1 b-tag,0.16171188035967268
+MLP (tuned),m_wwbb,jet2_btag_0,jet2 b-tag,0.1545475364123185
+MLP (tuned),m_wwbb,jet2_btag_1,jet2 b-tag,0.0964009674783571
+MLP (tuned),m_wwbb,jet2_btag_2,jet2 b-tag,0.14945071469867535
+MLP (tuned),m_wwbb,jet3_btag_0,jet3 b-tag,0.14918705930609785
+MLP (tuned),m_wwbb,jet3_btag_1,jet3 b-tag,0.07085956550467704
+MLP (tuned),m_wwbb,jet3_btag_2,jet3 b-tag,0.10984304872855954
+MLP (tuned),m_wwbb,jet4_btag_0,jet4 b-tag,0.12255954519341435
+MLP (tuned),m_wwbb,jet4_btag_1,jet4 b-tag,0.03953687858177296
+MLP (tuned),m_wwbb,jet4_btag_2,jet4 b-tag,0.10214435360308427
+XGBoost (tuned),m_jj,lepton_pT,lepton,0.012843621231354798
+XGBoost (tuned),m_jj,lepton_eta,lepton,0.008625586716774113
+XGBoost (tuned),m_jj,lepton_phi,lepton,0.010334262334634753
+XGBoost (tuned),m_jj,missing_energy_magnitude,missing energy,0.021676204149479156
+XGBoost (tuned),m_jj,missing_energy_phi,missing energy,0.009315057944958507
+XGBoost (tuned),m_jj,jet1_pt,jet1 kinematics,0.14597862648209112
+XGBoost (tuned),m_jj,jet1_eta,jet1 kinematics,0.012290665335956725
+XGBoost (tuned),m_jj,jet1_phi,jet1 kinematics,0.010022211057302494
+XGBoost (tuned),m_jj,jet2_pt,jet2 kinematics,0.2033464460147713
+XGBoost (tuned),m_jj,jet2_eta,jet2 kinematics,0.013518790054752532
+XGBoost (tuned),m_jj,jet2_phi,jet2 kinematics,0.01034636227342602
+XGBoost (tuned),m_jj,jet3_pt,jet3 kinematics,0.12684840483346269
+XGBoost (tuned),m_jj,jet3_eta,jet3 kinematics,0.014664397594334555
+XGBoost (tuned),m_jj,jet3_phi,jet3 kinematics,0.013183809650900838
+XGBoost (tuned),m_jj,jet4_pt,jet4 kinematics,0.02231807007906837
+XGBoost (tuned),m_jj,jet4_eta,jet4 kinematics,0.01444911579694239
+XGBoost (tuned),m_jj,jet4_phi,jet4 kinematics,0.008799081992257539
+XGBoost (tuned),m_jj,jet1_btag_0,jet1 b-tag,0.023573332213811287
+XGBoost (tuned),m_jj,jet1_btag_1,jet1 b-tag,0.009058644883251497
+XGBoost (tuned),m_jj,jet1_btag_2,jet1 b-tag,0.009263583686380906
+XGBoost (tuned),m_jj,jet2_btag_0,jet2 b-tag,0.02309668089418203
+XGBoost (tuned),m_jj,jet2_btag_1,jet2 b-tag,0.008887794913206562
+XGBoost (tuned),m_jj,jet2_btag_2,jet2 b-tag,0.009595262032050746
+XGBoost (tuned),m_jj,jet3_btag_0,jet3 b-tag,0.0786143669389317
+XGBoost (tuned),m_jj,jet3_btag_1,jet3 b-tag,0.009303424977334223
+XGBoost (tuned),m_jj,jet3_btag_2,jet3 b-tag,0.009917245316639027
+XGBoost (tuned),m_jj,jet4_btag_0,jet4 b-tag,0.13431507725319305
+XGBoost (tuned),m_jj,jet4_btag_1,jet4 b-tag,0.0085980858163334
+XGBoost (tuned),m_jj,jet4_btag_2,jet4 b-tag,0.01169214472135226
+XGBoost (tuned),m_jjj,lepton_pT,lepton,0.01851366386676957
+XGBoost (tuned),m_jjj,lepton_eta,lepton,0.008784224484634534
+XGBoost (tuned),m_jjj,lepton_phi,lepton,0.009724855605299421
+XGBoost (tuned),m_jjj,missing_energy_magnitude,missing energy,0.014895107547119592
+XGBoost (tuned),m_jjj,missing_energy_phi,missing energy,0.009101456307408176
+XGBoost (tuned),m_jjj,jet1_pt,jet1 kinematics,0.19964379858487846
+XGBoost (tuned),m_jjj,jet1_eta,jet1 kinematics,0.013977935744248247
+XGBoost (tuned),m_jjj,jet1_phi,jet1 kinematics,0.009251307880147724
+XGBoost (tuned),m_jjj,jet2_pt,jet2 kinematics,0.23883585536823432
+XGBoost (tuned),m_jjj,jet2_eta,jet2 kinematics,0.01715056047342557
+XGBoost (tuned),m_jjj,jet2_phi,jet2 kinematics,0.009102717228574758
+XGBoost (tuned),m_jjj,jet3_pt,jet3 kinematics,0.1556418164270705
+XGBoost (tuned),m_jjj,jet3_eta,jet3 kinematics,0.014667070141907424
+XGBoost (tuned),m_jjj,jet3_phi,jet3 kinematics,0.008853235156062941
+XGBoost (tuned),m_jjj,jet4_pt,jet4 kinematics,0.05063476942455741
+XGBoost (tuned),m_jjj,jet4_eta,jet4 kinematics,0.016874734855094938
+XGBoost (tuned),m_jjj,jet4_phi,jet4 kinematics,0.008427350671858631
+XGBoost (tuned),m_jjj,jet1_btag_0,jet1 b-tag,0.020308848574693224
+XGBoost (tuned),m_jjj,jet1_btag_1,jet1 b-tag,0.008888011019895954
+XGBoost (tuned),m_jjj,jet1_btag_2,jet1 b-tag,0.008775186815904138
+XGBoost (tuned),m_jjj,jet2_btag_0,jet2 b-tag,0.0344612326808612
+XGBoost (tuned),m_jjj,jet2_btag_1,jet2 b-tag,0.008254073441171761
+XGBoost (tuned),m_jjj,jet2_btag_2,jet2 b-tag,0.008564798882542619
+XGBoost (tuned),m_jjj,jet3_btag_0,jet3 b-tag,0.0635094898744007
+XGBoost (tuned),m_jjj,jet3_btag_1,jet3 b-tag,0.009272044024019144
+XGBoost (tuned),m_jjj,jet3_btag_2,jet3 b-tag,0.009110398565703942
+XGBoost (tuned),m_jjj,jet4_btag_0,jet4 b-tag,0.07511429019335553
+XGBoost (tuned),m_jjj,jet4_btag_1,jet4 b-tag,0.008082385008966747
+XGBoost (tuned),m_jjj,jet4_btag_2,jet4 b-tag,0.008499827997330525
+XGBoost (tuned),m_lv,lepton_pT,lepton,0.6394985197319486
+XGBoost (tuned),m_lv,lepton_eta,lepton,0.022490817679382172
+XGBoost (tuned),m_lv,lepton_phi,lepton,0.02800986966943891
+XGBoost (tuned),m_lv,missing_energy_magnitude,missing energy,0.7128295672547422
+XGBoost (tuned),m_lv,missing_energy_phi,missing energy,0.027767395108246787
+XGBoost (tuned),m_lv,jet1_pt,jet1 kinematics,0.023542741579364826
+XGBoost (tuned),m_lv,jet1_eta,jet1 kinematics,0.02394884529919157
+XGBoost (tuned),m_lv,jet1_phi,jet1 kinematics,0.02292038291367149
+XGBoost (tuned),m_lv,jet2_pt,jet2 kinematics,0.022321486173094405
+XGBoost (tuned),m_lv,jet2_eta,jet2 kinematics,0.02361970475598353
+XGBoost (tuned),m_lv,jet2_phi,jet2 kinematics,0.02064076909271536
+XGBoost (tuned),m_lv,jet3_pt,jet3 kinematics,0.022901062190536683
+XGBoost (tuned),m_lv,jet3_eta,jet3 kinematics,0.02223203017895596
+XGBoost (tuned),m_lv,jet3_phi,jet3 kinematics,0.02419536303769543
+XGBoost (tuned),m_lv,jet4_pt,jet4 kinematics,0.023168911911965274
+XGBoost (tuned),m_lv,jet4_eta,jet4 kinematics,0.023541875570769942
+XGBoost (tuned),m_lv,jet4_phi,jet4 kinematics,0.023197459926682498
+XGBoost (tuned),m_lv,jet1_btag_0,jet1 b-tag,0.01956064155295871
+XGBoost (tuned),m_lv,jet1_btag_1,jet1 b-tag,0.023304759064220595
+XGBoost (tuned),m_lv,jet1_btag_2,jet1 b-tag,0.022623212584009327
+XGBoost (tuned),m_lv,jet2_btag_0,jet2 b-tag,0.024597088855312713
+XGBoost (tuned),m_lv,jet2_btag_1,jet2 b-tag,0.024620752079581178
+XGBoost (tuned),m_lv,jet2_btag_2,jet2 b-tag,0.022070075097799947
+XGBoost (tuned),m_lv,jet3_btag_0,jet3 b-tag,0.02092603890927103
+XGBoost (tuned),m_lv,jet3_btag_1,jet3 b-tag,0.022150121765144117
+XGBoost (tuned),m_lv,jet3_btag_2,jet3 b-tag,0.02181417120916726
+XGBoost (tuned),m_lv,jet4_btag_0,jet4 b-tag,0.021510349351044268
+XGBoost (tuned),m_lv,jet4_btag_1,jet4 b-tag,0.022235510061639818
+XGBoost (tuned),m_lv,jet4_btag_2,jet4 b-tag,0.023845907004260182
+XGBoost (tuned),m_jlv,lepton_pT,lepton,0.22717882674886758
+XGBoost (tuned),m_jlv,lepton_eta,lepton,0.024574425833251895
+XGBoost (tuned),m_jlv,lepton_phi,lepton,0.013294405372217514
+XGBoost (tuned),m_jlv,missing_energy_magnitude,missing energy,0.350546535987001
+XGBoost (tuned),m_jlv,missing_energy_phi,missing energy,0.01285087193335558
+XGBoost (tuned),m_jlv,jet1_pt,jet1 kinematics,0.3178641460395248
+XGBoost (tuned),m_jlv,jet1_eta,jet1 kinematics,0.02130653524593405
+XGBoost (tuned),m_jlv,jet1_phi,jet1 kinematics,0.012334619944018915
+XGBoost (tuned),m_jlv,jet2_pt,jet2 kinematics,0.2084682290931881
+XGBoost (tuned),m_jlv,jet2_eta,jet2 kinematics,0.017078514166772196
+XGBoost (tuned),m_jlv,jet2_phi,jet2 kinematics,0.014111954676203907
+XGBoost (tuned),m_jlv,jet3_pt,jet3 kinematics,0.11954998622118236
+XGBoost (tuned),m_jlv,jet3_eta,jet3 kinematics,0.01587999419231463
+XGBoost (tuned),m_jlv,jet3_phi,jet3 kinematics,0.012987892872769162
+XGBoost (tuned),m_jlv,jet4_pt,jet4 kinematics,0.07363169743571346
+XGBoost (tuned),m_jlv,jet4_eta,jet4 kinematics,0.015643135332571906
+XGBoost (tuned),m_jlv,jet4_phi,jet4 kinematics,0.012413301185217496
+XGBoost (tuned),m_jlv,jet1_btag_0,jet1 b-tag,0.14189470147915467
+XGBoost (tuned),m_jlv,jet1_btag_1,jet1 b-tag,0.012902727845959172
+XGBoost (tuned),m_jlv,jet1_btag_2,jet1 b-tag,0.014915035746300195
+XGBoost (tuned),m_jlv,jet2_btag_0,jet2 b-tag,0.07129168779031979
+XGBoost (tuned),m_jlv,jet2_btag_1,jet2 b-tag,0.013709443034720254
+XGBoost (tuned),m_jlv,jet2_btag_2,jet2 b-tag,0.013958507498208962
+XGBoost (tuned),m_jlv,jet3_btag_0,jet3 b-tag,0.03676079830373838
+XGBoost (tuned),m_jlv,jet3_btag_1,jet3 b-tag,0.013605746099064423
+XGBoost (tuned),m_jlv,jet3_btag_2,jet3 b-tag,0.01421066927412483
+XGBoost (tuned),m_jlv,jet4_btag_0,jet4 b-tag,0.030736125651069597
+XGBoost (tuned),m_jlv,jet4_btag_1,jet4 b-tag,0.013726891699212302
+XGBoost (tuned),m_jlv,jet4_btag_2,jet4 b-tag,0.013563428472322638
+XGBoost (tuned),m_bb,lepton_pT,lepton,0.03148256828302063
+XGBoost (tuned),m_bb,lepton_eta,lepton,0.015375629014173043
+XGBoost (tuned),m_bb,lepton_phi,lepton,0.014952834029543645
+XGBoost (tuned),m_bb,missing_energy_magnitude,missing energy,0.040158181929506424
+XGBoost (tuned),m_bb,missing_energy_phi,missing energy,0.015129441370400025
+XGBoost (tuned),m_bb,jet1_pt,jet1 kinematics,0.4573618760149085
+XGBoost (tuned),m_bb,jet1_eta,jet1 kinematics,0.02547817748561145
+XGBoost (tuned),m_bb,jet1_phi,jet1 kinematics,0.015633230972291988
+XGBoost (tuned),m_bb,jet2_pt,jet2 kinematics,0.4215618313622821
+XGBoost (tuned),m_bb,jet2_eta,jet2 kinematics,0.021823527088609497
+XGBoost (tuned),m_bb,jet2_phi,jet2 kinematics,0.014814860409980687
+XGBoost (tuned),m_bb,jet3_pt,jet3 kinematics,0.1926584678687025
+XGBoost (tuned),m_bb,jet3_eta,jet3 kinematics,0.02130004446392589
+XGBoost (tuned),m_bb,jet3_phi,jet3 kinematics,0.016957833894307522
+XGBoost (tuned),m_bb,jet4_pt,jet4 kinematics,0.10981245990813525
+XGBoost (tuned),m_bb,jet4_eta,jet4 kinematics,0.02001822899347366
+XGBoost (tuned),m_bb,jet4_phi,jet4 kinematics,0.015243810728159826
+XGBoost (tuned),m_bb,jet1_btag_0,jet1 b-tag,0.23532011249269097
+XGBoost (tuned),m_bb,jet1_btag_1,jet1 b-tag,0.015646824508061236
+XGBoost (tuned),m_bb,jet1_btag_2,jet1 b-tag,0.01658417051436615
+XGBoost (tuned),m_bb,jet2_btag_0,jet2 b-tag,0.1324565352538075
+XGBoost (tuned),m_bb,jet2_btag_1,jet2 b-tag,0.016174509382962294
+XGBoost (tuned),m_bb,jet2_btag_2,jet2 b-tag,0.020701773735478098
+XGBoost (tuned),m_bb,jet3_btag_0,jet3 b-tag,0.08291205433982649
+XGBoost (tuned),m_bb,jet3_btag_1,jet3 b-tag,0.015725327553251137
+XGBoost (tuned),m_bb,jet3_btag_2,jet3 b-tag,0.01625316199352516
+XGBoost (tuned),m_bb,jet4_btag_0,jet4 b-tag,0.04423482924902002
+XGBoost (tuned),m_bb,jet4_btag_1,jet4 b-tag,0.01606752671699029
+XGBoost (tuned),m_bb,jet4_btag_2,jet4 b-tag,0.016912010966287257
+XGBoost (tuned),m_wbb,lepton_pT,lepton,0.11335237983553113
+XGBoost (tuned),m_wbb,lepton_eta,lepton,0.022416269343160003
+XGBoost (tuned),m_wbb,lepton_phi,lepton,0.013512375958143884
+XGBoost (tuned),m_wbb,missing_energy_magnitude,missing energy,0.19470083458378806
+XGBoost (tuned),m_wbb,missing_energy_phi,missing energy,0.014287404522815303
+XGBoost (tuned),m_wbb,jet1_pt,jet1 kinematics,0.4387159919997707
+XGBoost (tuned),m_wbb,jet1_eta,jet1 kinematics,0.02485503782627748
+XGBoost (tuned),m_wbb,jet1_phi,jet1 kinematics,0.01372796172884724
+XGBoost (tuned),m_wbb,jet2_pt,jet2 kinematics,0.33456756670257276
+XGBoost (tuned),m_wbb,jet2_eta,jet2 kinematics,0.02376026064990765
+XGBoost (tuned),m_wbb,jet2_phi,jet2 kinematics,0.013054008779217106
+XGBoost (tuned),m_wbb,jet3_pt,jet3 kinematics,0.21038645296895772
+XGBoost (tuned),m_wbb,jet3_eta,jet3 kinematics,0.02234383442354937
+XGBoost (tuned),m_wbb,jet3_phi,jet3 kinematics,0.014359434109027007
+XGBoost (tuned),m_wbb,jet4_pt,jet4 kinematics,0.09621581311611722
+XGBoost (tuned),m_wbb,jet4_eta,jet4 kinematics,0.01868323574361843
+XGBoost (tuned),m_wbb,jet4_phi,jet4 kinematics,0.014694837269725423
+XGBoost (tuned),m_wbb,jet1_btag_0,jet1 b-tag,0.14598282412981375
+XGBoost (tuned),m_wbb,jet1_btag_1,jet1 b-tag,0.01440404361889886
+XGBoost (tuned),m_wbb,jet1_btag_2,jet1 b-tag,0.016257787325499994
+XGBoost (tuned),m_wbb,jet2_btag_0,jet2 b-tag,0.09540444862140766
+XGBoost (tuned),m_wbb,jet2_btag_1,jet2 b-tag,0.015345476398073554
+XGBoost (tuned),m_wbb,jet2_btag_2,jet2 b-tag,0.01447145285874424
+XGBoost (tuned),m_wbb,jet3_btag_0,jet3 b-tag,0.05341051124063001
+XGBoost (tuned),m_wbb,jet3_btag_1,jet3 b-tag,0.014675472735263992
+XGBoost (tuned),m_wbb,jet3_btag_2,jet3 b-tag,0.01577679814073508
+XGBoost (tuned),m_wbb,jet4_btag_0,jet4 b-tag,0.03618970048638463
+XGBoost (tuned),m_wbb,jet4_btag_1,jet4 b-tag,0.013630202853412338
+XGBoost (tuned),m_wbb,jet4_btag_2,jet4 b-tag,0.015375417164782046
+XGBoost (tuned),m_wwbb,lepton_pT,lepton,0.1324496059676785
+XGBoost (tuned),m_wwbb,lepton_eta,lepton,0.02373417859635619
+XGBoost (tuned),m_wwbb,lepton_phi,lepton,0.012561686360665365
+XGBoost (tuned),m_wwbb,missing_energy_magnitude,missing energy,0.22816337996760924
+XGBoost (tuned),m_wwbb,missing_energy_phi,missing energy,0.013042268105142094
+XGBoost (tuned),m_wwbb,jet1_pt,jet1 kinematics,0.35421109943045365
+XGBoost (tuned),m_wwbb,jet1_eta,jet1 kinematics,0.02205395694437357
+XGBoost (tuned),m_wwbb,jet1_phi,jet1 kinematics,0.012024801138864482
+XGBoost (tuned),m_wwbb,jet2_pt,jet2 kinematics,0.28885117065208105
+XGBoost (tuned),m_wwbb,jet2_eta,jet2 kinematics,0.020781752662001295
+XGBoost (tuned),m_wwbb,jet2_phi,jet2 kinematics,0.011375256122111153
+XGBoost (tuned),m_wwbb,jet3_pt,jet3 kinematics,0.18617324122482715
+XGBoost (tuned),m_wwbb,jet3_eta,jet3 kinematics,0.02085922096583901
+XGBoost (tuned),m_wwbb,jet3_phi,jet3 kinematics,0.01260180537747845
+XGBoost (tuned),m_wwbb,jet4_pt,jet4 kinematics,0.10422448819609528
+XGBoost (tuned),m_wwbb,jet4_eta,jet4 kinematics,0.017155723727508444
+XGBoost (tuned),m_wwbb,jet4_phi,jet4 kinematics,0.012510163291573865
+XGBoost (tuned),m_wwbb,jet1_btag_0,jet1 b-tag,0.07009841721413905
+XGBoost (tuned),m_wwbb,jet1_btag_1,jet1 b-tag,0.012307901425416358
+XGBoost (tuned),m_wwbb,jet1_btag_2,jet1 b-tag,0.012910186827000123
+XGBoost (tuned),m_wwbb,jet2_btag_0,jet2 b-tag,0.042977460439750814
+XGBoost (tuned),m_wwbb,jet2_btag_1,jet2 b-tag,0.013282330502680217
+XGBoost (tuned),m_wwbb,jet2_btag_2,jet2 b-tag,0.013118783455146815
+XGBoost (tuned),m_wwbb,jet3_btag_0,jet3 b-tag,0.025945882225849873
+XGBoost (tuned),m_wwbb,jet3_btag_1,jet3 b-tag,0.012637039885248771
+XGBoost (tuned),m_wwbb,jet3_btag_2,jet3 b-tag,0.014080511819906032
+XGBoost (tuned),m_wwbb,jet4_btag_0,jet4 b-tag,0.02213876886352579
+XGBoost (tuned),m_wwbb,jet4_btag_1,jet4 b-tag,0.013327687119418034
+XGBoost (tuned),m_wwbb,jet4_btag_2,jet4 b-tag,0.013020360524524465

@@ -1,0 +1,8 @@
+target,MLP (tuned),XGBoost (tuned),rank agreement (Spearman)
+m_jj,"jet1_pt, jet3_pt, jet2_pt","jet2_pt, jet1_pt, jet4_btag_0",0.479
+m_jjj,"jet3_btag_0, jet3_pt, jet2_pt","jet2_pt, jet1_pt, jet3_pt",0.441
+m_lv,"missing_energy_magnitude, lepton_pT, jet4_btag_2","missing_energy_magnitude, lepton_pT, lepton_phi",0.3
+m_jlv,"missing_energy_magnitude, jet1_btag_0, lepton_pT","missing_energy_magnitude, jet1_pt, lepton_pT",0.671
+m_bb,"jet1_btag_0, jet1_btag_2, jet2_btag_0","jet1_pt, jet2_pt, jet1_btag_0",0.507
+m_wbb,"jet1_pt, jet1_btag_0, jet2_pt","jet1_pt, jet2_pt, jet3_pt",0.655
+m_wwbb,"missing_energy_magnitude, jet1_pt, jet2_pt","jet1_pt, jet2_pt, missing_energy_magnitude",0.732

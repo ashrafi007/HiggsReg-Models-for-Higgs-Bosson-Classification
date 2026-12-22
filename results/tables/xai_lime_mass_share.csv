@@ -1,0 +1,7 @@
+model,setup,7 masses,raw columns
+MLP (tuned),A,,1.0
+MLP (tuned),B,0.433,0.567
+MLP (tuned),C,0.459,0.541
+XGBoost (tuned),A,,1.0
+XGBoost (tuned),B,0.523,0.477
+XGBoost (tuned),C,0.61,0.39

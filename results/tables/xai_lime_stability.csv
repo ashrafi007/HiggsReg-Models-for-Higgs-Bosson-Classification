@@ -1,0 +1,4 @@
+pair of seeds,mean correlation of weights,overlap of the top-3 features
+11 vs 12,0.876,0.578
+11 vs 13,0.88,0.5
+12 vs 13,0.878,0.578
