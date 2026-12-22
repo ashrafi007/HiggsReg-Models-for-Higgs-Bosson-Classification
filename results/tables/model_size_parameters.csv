@@ -1,0 +1,19 @@
+task,model,parameters,file_MB,note,tree nodes,trees
+regression,"MLP (256,128,64)",49287.0,,,,
+regression,MLP tuned (2x256),75271.0,0.9,,,
+classification A,MLP tuned (3x256),139521.0,1.7,,,
+classification A,TabPack (32 members),15195424.0,,"474,857 per member",,
+classification B,MLP tuned (3x256),141313.0,0.1,,,
+classification B,TabPack (32 members),16573472.0,,"517,921 per member",,
+classification C,MLP tuned (3x256),141313.0,1.7,,,
+classification C,TabPack (32 members),16573472.0,,"517,921 per member",,
+regression,TabPack (32 members),15269344.0,,"477,167 per member",,
+regression,XGBoost tuned,,171.9,,4991577.0,3241.0
+classification A,XGBoost tuned,,33.2,,961261.0,747.0
+regression,CatBoost tuned,,60.2,,,
+regression,RandomForest tuned,,,,,
+classification A,RandomForest tuned,,7097.3,,,
+regression (language model),DistilBERT,66000000.0,265.5,public base-model size; file holds the saved weights,,
+regression (language model),RoBERTa,125000000.0,498.7,public base-model size; file holds the saved weights,,
+regression (language model),Qwen2.5-0.5B (LoRA),494000000.0,8.7,public base-model size; file holds the saved weights,,
+regression (language model),Llama-3.2-1B (LoRA),1236000000.0,18.1,public base-model size; file holds the saved weights,,

@@ -33,8 +33,11 @@ tables/paper_tabprep_classification_setupA_gain.csv,Models_PaperPipelines/TabPre
 tables/paper_tabprep_classification_setupB_gain.csv,Models_PaperPipelines/TabPrep/classification_setupB/gain_table.csv,PaperPipelines TabPrep
 tables/paper_tabprep_classification_setupC_gain.csv,Models_PaperPipelines/TabPrep/classification_setupC/gain_table.csv,PaperPipelines TabPrep
 tables/paper_tabprep_regression_setupA_gain.csv,Models_PaperPipelines/TabPrep/regression_setupA/gain_table.csv,PaperPipelines TabPrep
+tables/classification_confusion_metrics.csv,written directly by the phase notebook,P1/P2/P4/P5 notebooks
 tables/conformal_mondrian.csv,written directly by the phase notebook,P1/P2/P4/P5 notebooks
 tables/conformal_split.csv,written directly by the phase notebook,P1/P2/P4/P5 notebooks
+tables/language_models_equal_size.csv,written directly by the phase notebook,P1/P2/P4/P5 notebooks
+tables/model_size_parameters.csv,written directly by the phase notebook,P1/P2/P4/P5 notebooks
 tables/setupC_feature_quality.csv,written directly by the phase notebook,P1/P2/P4/P5 notebooks
 tables/shift_baseline_mlp_A.csv,written directly by the phase notebook,P1/P2/P4/P5 notebooks
 tables/shift_classification.csv,written directly by the phase notebook,P1/P2/P4/P5 notebooks
@@ -43,6 +46,13 @@ tables/shift_grid.csv,written directly by the phase notebook,P1/P2/P4/P5 noteboo
 tables/shift_noise_by_group_mlp_A.csv,written directly by the phase notebook,P1/P2/P4/P5 notebooks
 tables/shift_refresh_gain.csv,written directly by the phase notebook,P1/P2/P4/P5 notebooks
 tables/shift_regression_r2.csv,written directly by the phase notebook,P1/P2/P4/P5 notebooks
+tables/xai_lime_classification_importance.csv,written directly by the phase notebook,P1/P2/P4/P5 notebooks
+tables/xai_lime_mass_share.csv,written directly by the phase notebook,P1/P2/P4/P5 notebooks
+tables/xai_lime_model_agreement.csv,written directly by the phase notebook,P1/P2/P4/P5 notebooks
+tables/xai_lime_regression_importance.csv,written directly by the phase notebook,P1/P2/P4/P5 notebooks
+tables/xai_lime_regression_top_features.csv,written directly by the phase notebook,P1/P2/P4/P5 notebooks
+tables/xai_lime_stability.csv,written directly by the phase notebook,P1/P2/P4/P5 notebooks
+tables/xai_permutation_vs_lime_MLP_A.csv,written directly by the phase notebook,P1/P2/P4/P5 notebooks
 tables/headline_results.csv,built in this notebook from the tables above,P7
 figures/regression_comparison_r2.png,Models_Ensembles/comparison_r2.png,copied
 figures/regression_per_target_r2.png,Models_Ensembles/comparison_per_target_r2.png,copied
