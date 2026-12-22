@@ -32,3 +32,16 @@ Models_PaperPipelines/
 Models_PaperPipelines_FAST/
 Models_Classification_Ensembles/
 Models_Classification_Ensembles_FAST/
+
+# P7: result tables are part of the report evidence (the *.csv rule above would hide them)
+!results/tables/*.csv
+!results/tables_index.csv
+
+# P4-P6 caches and fold models (large, recreated by the notebooks)
+Shift/regressors/
+Shift/regressors_FAST/
+Shift/preds/
+Shift/preds_*/
+Shift/figures_FAST/
+Scaling/figures_FAST/
+Scaling/*_FAST*
