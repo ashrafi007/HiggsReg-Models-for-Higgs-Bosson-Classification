@@ -1,0 +1,16 @@
+n,mean,std,task,setup
+10000,-0.0372,0.0053,regression,A
+30000,-0.0529,0.0107,regression,A
+100000,0.0118,0.0005,regression,A
+300000,0.0201,0.0013,regression,A
+1000000,0.0373,0.0013,regression,A
+10000,-0.0257,0.0118,classification,A
+30000,-0.0168,0.0025,classification,A
+100000,-0.0027,0.0026,classification,A
+300000,0.0085,0.0008,classification,A
+1000000,0.0387,0.0019,classification,A
+10000,-0.0465,0.0016,classification,C
+30000,-0.0335,0.003,classification,C
+100000,-0.0122,0.0022,classification,C
+300000,-0.0005,0.0007,classification,C
+1000000,0.0102,0.0009,classification,C

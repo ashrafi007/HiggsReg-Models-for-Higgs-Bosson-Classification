@@ -1,0 +1,8 @@
+,A,B,C
+LogReg,0.0,0.0,0.0
+RandomForest,0.0,0.027,0.06
+MLP,0.332,0.319,0.344
+XGBoost,0.236,0.307,0.278
+CatBoost,0.499,0.4,0.347
+NystroemLogReg,0.0,0.0,0.0
+intercept,-0.034,-0.023,-0.021

@@ -1,0 +1,7 @@
+task,model,reaches the score of,score,rows needed,fraction of the 1M rows
+regression A,MLP,"XGBoost at 1,000,000 rows",0.5976,349063.4849326615,0.34906348493266154
+regression A,XGBoost,"MLP at 1,000,000 rows",0.6349,,
+classification A,MLP,"XGBoost at 1,000,000 rows",0.757,357555.9066382205,0.35755590663822046
+classification A,XGBoost,"MLP at 1,000,000 rows",0.7956,,
+classification C,MLP,"XGBoost at 1,000,000 rows",0.8089,493604.3577403355,0.4936043577403355
+classification C,XGBoost,"MLP at 1,000,000 rows",0.8191,,

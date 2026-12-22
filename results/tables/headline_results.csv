@@ -1,0 +1,75 @@
+section,item,metric,value,source
+regression,MLP (untuned),test R2 (seed 0),0.6337,regression_comparison_test_metrics.csv
+regression,Stacking (tuned),test R2 (seed 0),0.6324,regression_comparison_test_metrics.csv
+regression,MLP (tuned),test R2 (seed 0),0.6291,regression_comparison_test_metrics.csv
+regression,Stacking (untuned),test R2 (seed 0),0.6288,regression_comparison_test_metrics.csv
+regression,Blending (tuned),test R2 (seed 0),0.614,regression_comparison_test_metrics.csv
+regression,XGBoost (tuned),test R2 (seed 0),0.5974,regression_comparison_test_metrics.csv
+regression,CatBoost (tuned),test R2 (seed 0),0.5802,regression_comparison_test_metrics.csv
+regression,Blending (untuned),test R2 (seed 0),0.5753,regression_comparison_test_metrics.csv
+classification (tuned),"MLP, setup A",test AUC,0.794,classification_ensembles_tuned_auc.csv
+classification (tuned),"XGBoost, setup A",test AUC,0.7564,classification_ensembles_tuned_auc.csv
+classification (tuned),"CatBoost, setup A",test AUC,0.7646,classification_ensembles_tuned_auc.csv
+classification (tuned),"Blending, setup A",test AUC,0.7587,classification_ensembles_tuned_auc.csv
+classification (tuned),"Stacking, setup A",test AUC,0.7924,classification_ensembles_tuned_auc.csv
+classification (tuned),"MLP, setup B",test AUC,0.8407,classification_ensembles_tuned_auc.csv
+classification (tuned),"XGBoost, setup B",test AUC,0.8319,classification_ensembles_tuned_auc.csv
+classification (tuned),"CatBoost, setup B",test AUC,0.8352,classification_ensembles_tuned_auc.csv
+classification (tuned),"Blending, setup B",test AUC,0.8321,classification_ensembles_tuned_auc.csv
+classification (tuned),"Stacking, setup B",test AUC,0.8425,classification_ensembles_tuned_auc.csv
+classification (tuned),"MLP, setup C",test AUC,0.8184,classification_ensembles_tuned_auc.csv
+classification (tuned),"XGBoost, setup C",test AUC,0.809,classification_ensembles_tuned_auc.csv
+classification (tuned),"CatBoost, setup C",test AUC,0.813,classification_ensembles_tuned_auc.csv
+classification (tuned),"Blending, setup C",test AUC,0.8096,classification_ensembles_tuned_auc.csv
+classification (tuned),"Stacking, setup C",test AUC,0.8222,classification_ensembles_tuned_auc.csv
+TabPack,classification setup A,test AUC,0.8216,paper_tabpack.csv
+TabPack,classification setup B,test AUC,0.8508,paper_tabpack.csv
+TabPack,classification setup C,test AUC,0.8287,paper_tabpack.csv
+TabPack,regression setup A,test R2,0.6492,paper_tabpack.csv
+TabPrep,classification A Linear,base,0.5851,paper_tabprep.csv
+TabPrep,classification A Linear,base + OAFE + RSFC,0.655,paper_tabprep.csv
+TabPrep,classification A XGBoost,base,0.7179,paper_tabprep.csv
+TabPrep,classification A XGBoost,base + OAFE + RSFC,0.7288,paper_tabprep.csv
+TabPrep,classification B Linear,base,0.6704,paper_tabprep.csv
+TabPrep,classification B Linear,base + OAFE + RSFC,0.7818,paper_tabprep.csv
+TabPrep,classification B XGBoost,base,0.8158,paper_tabprep.csv
+TabPrep,classification B XGBoost,base + OAFE + RSFC,0.8169,paper_tabprep.csv
+TabPrep,classification C Linear,base,0.6705,paper_tabprep.csv
+TabPrep,classification C Linear,base + OAFE + RSFC,0.7594,paper_tabprep.csv
+TabPrep,classification C XGBoost,base,0.7924,paper_tabprep.csv
+TabPrep,classification C XGBoost,base + OAFE + RSFC,0.7938,paper_tabprep.csv
+TabPrep,regression A Linear,base,0.2454,paper_tabprep.csv
+TabPrep,regression A Linear,base + OAFE + RSFC,0.3059,paper_tabprep.csv
+TabPrep,regression A XGBoost,base,0.5401,paper_tabprep.csv
+TabPrep,regression A XGBoost,base + OAFE + RSFC,0.5439,paper_tabprep.csv
+shift (P5),"Stacking, A, clean",test AUC,0.7924,shift_classification.csv
+shift (P5),"Stacking, C refreshed, clean",test AUC,0.8222,shift_classification.csv
+shift (P5),"Stacking, A, noise_p025",test AUC,0.7572,shift_classification.csv
+shift (P5),"Stacking, C refreshed, noise_p025",test AUC,0.7533,shift_classification.csv
+shift (P5),"Stacking, A, noise_p050",test AUC,0.6881,shift_classification.csv
+shift (P5),"Stacking, C refreshed, noise_p050",test AUC,0.6617,shift_classification.csv
+shift (P5),"Stacking, A, combined_p050",test AUC,0.6561,shift_classification.csv
+shift (P5),"Stacking, C refreshed, combined_p050",test AUC,0.6292,shift_classification.csv
+shift (P5),"MLP conformal, clean",coverage (target 0.90),0.9,shift_conformal.csv
+shift (P5),"MLP conformal, clean",coverage after recalibration,0.9,shift_conformal.csv
+shift (P5),"MLP conformal, noise_p025",coverage (target 0.90),0.8026,shift_conformal.csv
+shift (P5),"MLP conformal, noise_p025",coverage after recalibration,0.8997,shift_conformal.csv
+shift (P5),"MLP conformal, noise_p050",coverage (target 0.90),0.7085,shift_conformal.csv
+shift (P5),"MLP conformal, noise_p050",coverage after recalibration,0.9002,shift_conformal.csv
+shift (P5),"MLP conformal, combined_p050",coverage (target 0.90),0.6119,shift_conformal.csv
+shift (P5),"MLP conformal, combined_p050",coverage after recalibration,0.9002,shift_conformal.csv
+scaling (P6),"regression A, 10,000 rows",MLP minus XGBoost,-0.0372,scaling_gap.csv
+scaling (P6),"regression A, 30,000 rows",MLP minus XGBoost,-0.0529,scaling_gap.csv
+scaling (P6),"regression A, 100,000 rows",MLP minus XGBoost,0.0118,scaling_gap.csv
+scaling (P6),"regression A, 300,000 rows",MLP minus XGBoost,0.0201,scaling_gap.csv
+scaling (P6),"regression A, 1,000,000 rows",MLP minus XGBoost,0.0373,scaling_gap.csv
+scaling (P6),"classification A, 10,000 rows",MLP minus XGBoost,-0.0257,scaling_gap.csv
+scaling (P6),"classification A, 30,000 rows",MLP minus XGBoost,-0.0168,scaling_gap.csv
+scaling (P6),"classification A, 100,000 rows",MLP minus XGBoost,-0.0027,scaling_gap.csv
+scaling (P6),"classification A, 300,000 rows",MLP minus XGBoost,0.0085,scaling_gap.csv
+scaling (P6),"classification A, 1,000,000 rows",MLP minus XGBoost,0.0387,scaling_gap.csv
+scaling (P6),"classification C, 10,000 rows",MLP minus XGBoost,-0.0465,scaling_gap.csv
+scaling (P6),"classification C, 30,000 rows",MLP minus XGBoost,-0.0335,scaling_gap.csv
+scaling (P6),"classification C, 100,000 rows",MLP minus XGBoost,-0.0122,scaling_gap.csv
+scaling (P6),"classification C, 300,000 rows",MLP minus XGBoost,-0.0005,scaling_gap.csv
+scaling (P6),"classification C, 1,000,000 rows",MLP minus XGBoost,0.0102,scaling_gap.csv
